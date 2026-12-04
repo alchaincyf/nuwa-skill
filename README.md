@@ -342,7 +342,7 @@ nuwa-skill/
 
 | 平台 | 链接 |
 |------|------|
-| 🌐 官网 | [bookai.top](https://bookai.top) · [huasheng.ai](https://www.huasheng.ai) |
+| 🌐 官网 | [bookai.top](https://bookai.top) · [huasheng.ai](https://www.huasheng.ai) · [coderwithai.top](https://www.coderwithai.top/)（AI编程入门） |
 | 𝕏 Twitter | [@AlchainHust](https://x.com/AlchainHust) |
 | 📺 B站 | [花叔](https://space.bilibili.com/14097567) |
 | ▶️ YouTube | [@Alchain](https://www.youtube.com/@Alchain) |
