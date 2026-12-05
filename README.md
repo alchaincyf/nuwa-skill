@@ -45,6 +45,8 @@
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill)
+
 ---
 
 ## 效果示例

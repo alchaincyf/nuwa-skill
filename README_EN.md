@@ -31,6 +31,8 @@ Just input a name — Nuwa handles research, extraction, and validation automati
 
 </div>
 
+> 🌐 **Official Guide, Examples & Quick Install**: [English Guide →](https://www.huasheng.ai/en/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill) | [中文指南 →](https://www.huasheng.ai/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill)
+
 ---
 
 ## Examples
