@@ -120,10 +120,12 @@ def check_target_repo(slug, token):
         return True, items
     items.append(("✅", "含 SKILL.md（按skill类审核）"))
 
-    if "诚实边界" in skill_md or "Honest" in skill_md or "honest-limits" in skill_md.lower():
+    # 现行模板（references/skill-template.md）这一节叫「## 边界」，旧版叫「诚实边界」，两种都认
+    if ("诚实边界" in skill_md or "Honest" in skill_md or "honest-limits" in skill_md.lower()
+            or re.search(r"^#{1,6}\s*(?:边界|boundar)", skill_md, re.MULTILINE | re.IGNORECASE)):
         items.append(("✅", "SKILL.md 含诚实边界章节"))
     else:
-        items.append(("❌", "SKILL.md 缺「诚实边界」章节（收录门槛之一）"))
+        items.append(("❌", "SKILL.md 缺「边界」（旧版叫「诚实边界」）章节（收录门槛之一）"))
 
     refs = gh(f"/repos/{slug}/contents/references", token)
     if isinstance(refs, list) and refs:
