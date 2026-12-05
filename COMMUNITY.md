@@ -17,6 +17,7 @@
 | [hotcoffeeshake/tong-jincheng-skill](https://github.com/hotcoffeeshake/tong-jincheng-skill) | 童锦程视角 persona skill：吸引力原则、给台阶、人性不可考验，用于复盘聊天和判断关系阶段（保真度 77/100 · B） |
 | [muren1987/aili-wufeihua-caijing-perspective](https://github.com/muren1987/aili-wufeihua-caijing-perspective) | 艾丽的无废话财经（艾丽娜）视角：宏观数据、资本市场制度与地缘金融的结论先行解读框架 |
 | [Rockynowzzz/Jung-Adler-Freud-and-Feng](https://github.com/Rockynowzzz/Jung-Adler-Freud-and-Feng) | 心理学三巨头（弗洛伊德/荣格/阿德勒）+ 中文互联网"弗洛伊峰"，四人思维操作系统合集，全员保真度 A 级 |
+| [aWorlding1/kurumi-fukuga-skill](https://github.com/aWorlding1/kurumi-fukuga-skill) | 福賀久留美视角 persona skill：《FX战士久留美》主角，误学习、自我证明、刹车在别人手里（保真度 79/100 · B） |
 
 ## 多人格编排
 
