@@ -1,6 +1,8 @@
+<p align="right">🌐 <b>中文</b> · <a href="README_EN.md"><b>English README →</b></a> · <a href="README_JA.md">日本語</a> · <a href="README_KO.md">한국어</a> · <a href="README_ES.md">Español</a></p>
+
 <div align="center">
 
-# 女娲.skill
+# 女娲.skill · Nuwa
 
 <p align="center">
   <img src="assets/hero.gif" alt="女娲.skill 宣传动画" />
@@ -12,7 +14,8 @@
 <a href="https://item.jd.com/14829817.html"><img src="https://raw.githubusercontent.com/alchaincyf/alchaincyf/main/assets/book-agent-skills-jd-c.jpg" alt="纸质书《图解Agent Skills：让AI记住你的工作方式》已上市，点击去京东购买" width="100%"></a>
 <!-- BOOK-PROMO-END -->
 
-> *「你想蒸馏的下一个员工，何必是同事」*
+> *「你想蒸馏的下一个员工，何必是同事」*<br>
+> *"The next person you want to distill doesn't have to be a colleague."*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
@@ -21,7 +24,8 @@
 
 <br>
 
-**女娲帮你蒸馏任何人的思维方式，让乔布斯、马斯克、芒格、费曼都给你打工。**
+**女娲帮你蒸馏任何人的思维方式，让乔布斯、马斯克、芒格、费曼都给你打工。**<br>
+<sub>Nuwa distills how anyone thinks: their mental models, decision heuristics and voice. Type a name; it researches, extracts and validates on its own.</sub>
 
 <sub>基于开放的 [Agent Skills 协议](https://agentskills.io)，可在 Claude Code、Codex、Cursor、OpenClaw、Hermes Agent、CodeBuddy、Workbuddy、Gemini CLI、OpenCode、DeepSeek Harness 等 50+ 兼容 runtime 中运行。</sub>
 
@@ -35,9 +39,6 @@
 
 <br>
 
-**其他语言 / Other Languages:**
-
-[English](README_EN.md) · [日本語](README_JA.md) · [한국어](README_KO.md) · [Español](README_ES.md)
 
 <br>
 
@@ -49,7 +50,9 @@
 
 ---
 
-## 效果示例
+<a name="效果示例"></a>
+
+## 效果示例 · Examples
 
 ```
 用户      ❯ 我同时想做自媒体、写书、做独立开发，精力完全不够
@@ -103,7 +106,9 @@ Naval     ❯ 你列了三个欲望。每个欲望都是你跟不快乐签的一
 
 ---
 
-## 安装
+<a name="安装"></a>
+
+## 安装 · Install
 
 女娲基于开放的 [Agent Skills](https://agentskills.io) 协议，可在任何 skills-compatible 的 AI agent runtime 中运行。
 
@@ -180,7 +185,9 @@ dsh plugin --profile web add github:alchaincyf/nuwa-skill
 
 ---
 
-## 女娲蒸馏了什么
+<a name="女娲蒸馏了什么"></a>
+
+## 女娲蒸馏了什么 · What Nuwa distills
 
 蒸馏各领域最强的人，需要提取比日常工作习惯更深的东西。女娲提取五层：
 
@@ -206,7 +213,9 @@ dsh plugin --profile web add github:alchaincyf/nuwa-skill
 
 ---
 
-## 已蒸馏人物
+<a name="已蒸馏人物"></a>
+
+## 已蒸馏人物 · Distilled people
 
 女娲已蒸馏了14位人物 + 1个主题。每个都是独立的、可直接安装使用的Skill，全部基于 Agent Skills 协议，可在 Claude Code / Codex / Cursor / OpenClaw / Hermes 等 runtime 通用：
 
@@ -243,7 +252,9 @@ dsh plugin --profile web add github:alchaincyf/nuwa-skill
 
 ---
 
-## 贡献与社区
+<a name="贡献与社区"></a>
+
+## 贡献与社区 · Contribute
 
 女娲的生态由社区一起长大，但走两条不同的路：
 
@@ -254,7 +265,9 @@ dsh plugin --profile web add github:alchaincyf/nuwa-skill
 
 ---
 
-## 达尔文.skill：让所有Skill持续进化
+<a name="达尔文skill让所有skill持续进化"></a>
+
+## 达尔文.skill：让所有Skill持续进化 · Darwin.skill: keep every skill evolving
 
 <div align="center">
 
@@ -274,7 +287,9 @@ npx skills add alchaincyf/darwin-skill
 
 ---
 
-## 工作原理
+<a name="工作原理"></a>
+
+## 工作原理 · How it works
 
 输入一个名字后，女娲做五件事：
 
@@ -294,7 +309,9 @@ npx skills add alchaincyf/darwin-skill
 
 ---
 
-## 仓库结构
+<a name="仓库结构"></a>
+
+## 仓库结构 · Repository structure
 
 ```
 nuwa-skill/
@@ -324,7 +341,9 @@ nuwa-skill/
 
 ---
 
-## 背后的故事
+<a name="背后的故事"></a>
+
+## 背后的故事 · The story behind it
 
 [同事.skill](https://github.com/titanwings/colleague-skill) 最近在GitHub爆火——把离职同事蒸馏成AI Skill，几天破5000星。它证明了一件事：蒸馏一个人是完全可行的。
 
@@ -338,7 +357,9 @@ nuwa-skill/
 
 ---
 
-## 关于作者
+<a name="关于作者"></a>
+
+## 关于作者 · About the author
 
 **花叔 Huashu** — AI Native Coder，独立开发者，代表作：小猫补光灯（AppStore 付费榜 Top1）
 
@@ -353,7 +374,9 @@ nuwa-skill/
 
 <img src="wechat-qrcode.jpg" alt="公众号二维码" width="360">
 
-## 许可证
+<a name="许可证"></a>
+
+## 许可证 · License
 
 MIT — 随便用，随便改，随便造。
 
