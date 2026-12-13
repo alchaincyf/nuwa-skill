@@ -17,6 +17,7 @@
 | [hotcoffeeshake/tong-jincheng-skill](https://github.com/hotcoffeeshake/tong-jincheng-skill) | 童锦程视角 persona skill：吸引力原则、给台阶、人性不可考验，用于复盘聊天和判断关系阶段（保真度 77/100 · B） |
 | [muren1987/aili-wufeihua-caijing-perspective](https://github.com/muren1987/aili-wufeihua-caijing-perspective) | 艾丽的无废话财经（艾丽娜）视角：宏观数据、资本市场制度与地缘金融的结论先行解读框架 |
 | [Rockynowzzz/Jung-Adler-Freud-and-Feng](https://github.com/Rockynowzzz/Jung-Adler-Freud-and-Feng) | 心理学三巨头（弗洛伊德/荣格/阿德勒）+ 中文互联网"弗洛伊峰"，四人思维操作系统合集，全员保真度 A 级 |
+| [xigua-haha/wzj-math](https://github.com/xigua-haha/wzj-math) | 不正经的wzj（B站UP主）数学思维操作系统：解题三部曲（已知-未知-联系）、九个自然问题、先理解再运用最后证明、六大块（保真度 100/100 · A）|
 
 ## 多人格编排
 
