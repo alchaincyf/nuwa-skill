@@ -85,6 +85,8 @@ Nuwa는 오픈된 [Agent Skills](https://agentskills.io) 표준 기반으로 구
 npx skills add alchaincyf/nuwa-skill
 ```
 
+> **유일한 출처**: GitHub의 `alchaincyf/nuwa-skill`에서만 설치하세요. 다른 계정에 있는 같은 이름의 skill은 제가 배포한 것이 아니며, 내용도 확인하지 않았습니다.
+
 현재 runtime을 자동 감지하여 올바른 디렉터리에 skill을 배치한다. 특정 runtime을 지정하려면 `-a claude-code` / `-a codex` / `-a cursor` / `-a openclaw` 등을 추가한다.
 
 ### 방법2: 수동 설치

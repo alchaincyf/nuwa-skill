@@ -85,6 +85,8 @@ Or use the universal CLI installer ([vercel-labs/skills](https://github.com/verc
 npx skills add alchaincyf/nuwa-skill
 ```
 
+> **One source**: install only from `alchaincyf/nuwa-skill` on GitHub. Skills with the same name under other accounts are not published by me, and I have not reviewed them.
+
 It auto-detects your runtime and places the skill in the correct directory. Add `-a claude-code` / `-a codex` / `-a cursor` / `-a openclaw` to target a specific runtime.
 
 ### Option 2: Manual install

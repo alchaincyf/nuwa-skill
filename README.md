@@ -122,6 +122,8 @@ Naval     ❯ 你列了三个欲望。每个欲望都是你跟不快乐签的一
 npx skills add alchaincyf/nuwa-skill
 ```
 
+> **唯一来源**：只认GitHub上的`alchaincyf/nuwa-skill`。其他账号下的同名skill不是我发布的，内容我没有核对过。
+
 它会自动识别你当前的 runtime 并把 skill 放到正确目录。需要指定时加 `-a claude-code` / `-a codex` / `-a cursor` / `-a openclaw` 等参数。
 
 ### 方式二：手动安装
