@@ -203,7 +203,7 @@ Nuwa ya ha destilado 14 personas + 1 tema. Cada uno es un skill independiente y 
 
 Los skills de personas destilan cómo piensa una mente; el skill temático destila la metodología de un campo. Cada repo incluye datos completos de investigación y conversaciones de ejemplo.
 
-🧪 **Tarjeta de fidelidad**: los 15 skills oficiales pasaron pruebas ciegas independientes con doble agente (consistencia de postura / reconocibilidad de estilo / honestidad en los límites / transparencia de fuentes / completitud estructural; metodología en [references/fidelity-scorecard.md](references/fidelity-scorecard.md)), **todos grado A (≥85)**. Puntuaciones: MrBeast/Naval/Taleb/Jobs/Karpathy/Paul Graham/Zhang Xuefeng 97 · Munger/Feynman/X Mentor 96 · Trump 95 · Ilya 94 · Zhang Yiming 93 · Sun Yuchen 91 · Musk 89. Tarjeta completa en el `FIDELITY.md` de cada skill.
+🧪 **Tarjeta de fidelidad**: 13 de los 15 skills oficiales pasaron pruebas ciegas independientes con doble agente y tienen puntuación total (consistencia de postura / reconocibilidad de estilo / honestidad en los límites / transparencia de fuentes / completitud estructural; metodología en [references/fidelity-scorecard.md](references/fidelity-scorecard.md)), **los 13 con grado A (≥85)**. Puntuaciones: MrBeast/Naval/Taleb/Karpathy/Paul Graham/Zhang Xuefeng 97 · Feynman/X Mentor 96 · Trump 95 · Ilya 94 · Zhang Yiming 93 · Sun Yuchen 91 · Musk 89. Jobs y Munger se volvieron a probar en su v2 con una comparación ciega a tres (sin skill / versión anterior / versión nueva), que no da un total sobre 100. Tarjeta completa en el `FIDELITY.md` de cada skill.
 
 ¿Quieres a alguien que no está en la lista? Instala Nuwa y solo di «destila a XXX».
 

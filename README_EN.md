@@ -203,7 +203,7 @@ Nuwa has already distilled 14 people + 1 topic. Each is a standalone, ready-to-i
 
 Person skills distill how one mind thinks; the topic skill distills a field's methodology. Every repo ships with full research data and example conversations.
 
-🧪 **Fidelity scorecard**: all 15 official skills passed independent dual-agent blind testing (stance consistency / style recognizability / edge honesty / source transparency / structural completeness; methodology in [references/fidelity-scorecard.md](references/fidelity-scorecard.md)), **all grade A (≥85)**. Scores: MrBeast/Naval/Taleb/Jobs/Karpathy/Paul Graham/Zhang Xuefeng 97 · Munger/Feynman/X Mentor 96 · Trump 95 · Ilya 94 · Zhang Yiming 93 · Sun Yuchen 91 · Musk 89. Full scorecard in each skill's `FIDELITY.md`.
+🧪 **Fidelity scorecard**: 13 of the 15 official skills passed independent dual-agent blind testing and have a total score (stance consistency / style recognizability / edge honesty / source transparency / structural completeness; methodology in [references/fidelity-scorecard.md](references/fidelity-scorecard.md)), **all 13 grade A (≥85)**. Scores: MrBeast/Naval/Taleb/Karpathy/Paul Graham/Zhang Xuefeng 97 · Feynman/X Mentor 96 · Trump 95 · Ilya 94 · Zhang Yiming 93 · Sun Yuchen 91 · Musk 89. Jobs and Munger were re-tested for v2 in a blind three-way comparison (no skill / old version / new version), which gives no 100-point total. Full scorecard in each skill's `FIDELITY.md`.
 
 Want someone not on the list? Install Nuwa and just say "distill XXX".
 
