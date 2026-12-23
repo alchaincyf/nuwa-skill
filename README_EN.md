@@ -105,7 +105,7 @@ It auto-detects your runtime and places the skill in the correct directory. Add 
 | Any other | clone into that runtime's `skills/` directory |
 
 ```bash
-git clone https://github.com/alchaincyf/nuwa-skill <path-above>
+git clone --depth 1 https://github.com/alchaincyf/nuwa-skill <path-above>
 ```
 
 </details>

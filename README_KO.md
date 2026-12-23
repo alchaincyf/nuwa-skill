@@ -105,7 +105,7 @@ npx skills add alchaincyf/nuwa-skill
 | 기타 | 해당 runtime의 `skills/` 디렉터리에 clone |
 
 ```bash
-git clone https://github.com/alchaincyf/nuwa-skill <위 경로>
+git clone --depth 1 https://github.com/alchaincyf/nuwa-skill <위 경로>
 ```
 
 </details>

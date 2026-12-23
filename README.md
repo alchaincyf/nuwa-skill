@@ -5,7 +5,7 @@
 # 女娲.skill · Nuwa
 
 <p align="center">
-  <img src="https://github.com/alchaincyf/nuwa-skill/releases/download/v2.0.2/hero.gif" alt="女娲.skill 宣传动画" />
+  <img src="https://github.com/alchaincyf/nuwa-skill/releases/download/v2.0.2/hero.webp" alt="女娲.skill 宣传动画" />
   <br/>
   <sub>动画由 huashu-motion 制作，女娲形象与每一种画风都由代码绘制</sub>
 </p>
@@ -142,7 +142,7 @@ npx skills add alchaincyf/nuwa-skill
 | 其他 runtime | clone 到对应 runtime 的 `skills/` 目录 |
 
 ```bash
-git clone https://github.com/alchaincyf/nuwa-skill <上面对应的路径>
+git clone --depth 1 https://github.com/alchaincyf/nuwa-skill <上面对应的路径>
 ```
 
 </details>
