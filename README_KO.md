@@ -101,7 +101,7 @@ npx skills add alchaincyf/nuwa-skill
 | Cursor | `~/.cursor/skills/nuwa-skill/` |
 | OpenClaw | `~/.openclaw/workspace/skills/nuwa-skill/` |
 | DeepSeek Harness | `~/.dsh/skills/nuwa-skill/` |
-| Hermes Agent | `tools/install_hermes_skill.py` 실행 |
+| Hermes Agent | `~/.hermes/skills/nuwa-skill/` |
 | 기타 | 해당 runtime의 `skills/` 디렉터리에 clone |
 
 ```bash

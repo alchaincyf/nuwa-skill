@@ -101,7 +101,7 @@ It auto-detects your runtime and places the skill in the correct directory. Add 
 | Cursor | `~/.cursor/skills/nuwa-skill/` |
 | OpenClaw | `~/.openclaw/workspace/skills/nuwa-skill/` |
 | DeepSeek Harness | `~/.dsh/skills/nuwa-skill/` |
-| Hermes Agent | run `tools/install_hermes_skill.py` |
+| Hermes Agent | `~/.hermes/skills/nuwa-skill/` |
 | Any other | clone into that runtime's `skills/` directory |
 
 ```bash
