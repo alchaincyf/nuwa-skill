@@ -25,6 +25,7 @@
 | 项目 | 说明 |
 |------|------|
 | [linzzzzzz/zhuzi-skill](https://github.com/linzzzzzz/zhuzi-skill) | 诸子.skill：让多个人格skill围绕同一问题结构化辩论 |
+| [freeyiyi1993/persona-shelf](https://github.com/freeyiyi1993/persona-shelf) | 人物书架：多个人物skill共用一个入口，平时只有一条description常驻，点名才读对应人物；可原样还原成独立skill |
 
 ## 主题应用（女娲方法论的领域迁移）
 
